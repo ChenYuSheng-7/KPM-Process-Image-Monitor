@@ -1,0 +1,40 @@
+# Local IDE state
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.aps
+
+# MSBuild, WDK and debugger outputs
+[Dd]ebug/
+[Rr]elease/
+x64/
+ARM64/
+Win32/
+ipch/
+*.obj
+*.tlog
+*.log
+*.pdb
+*.ilk
+*.exe
+*.sys
+*.cat
+*.dmp
+*.etl
+*.tmh
+*.wpp
+*.idb
+*.lastbuildstate
+*.ipdb
+*.iobj
+
+# Signing material and local captures
+*.pfx
+*.p12
+*.cer
+*.pvk
+*.pem
+*.key
+captures/
